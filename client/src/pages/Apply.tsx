@@ -2,9 +2,9 @@ import { Link } from "wouter";
 import { ArrowLeft, ArrowUpRight, Info, Instagram, Phone } from "lucide-react";
 import {
   CONTACT,
-  formatDate,
-  formatTimeLine,
   getProgramBrandName,
+  getProgramContact,
+  getProgramDateLabel,
 } from "@/lib/data";
 import { useSiteContent } from "@/lib/SiteContent";
 import { usePageMeta } from "@/lib/usePageMeta";
@@ -18,11 +18,12 @@ export default function Apply({ id }: { id: string }) {
     program?.description.slice(0, 120)
   );
   if (!program) return <NotFound />;
+  const contact = getProgramContact(program);
 
   const rows: [string, string][] = [
     ["프로그램", program.title],
     ["브랜드", getProgramBrandName(program)],
-    ["일정", `${formatDate(program.date)} ${program.time}`.trim()],
+    ["일정", `${getProgramDateLabel(program)} ${program.time}`.trim()],
   ];
   if (program.duration) rows.push(["소요 시간", program.duration]);
   rows.push(["장소", program.place]);
@@ -59,7 +60,9 @@ export default function Apply({ id }: { id: string }) {
         </h1>
         <p>
           {program.registrationOpen
-            ? "홈페이지에서는 결제나 개인정보를 받지 않습니다. 전화 또는 인스타그램 DM으로 편하게 신청·문의해 주세요."
+            ? `홈페이지에서는 결제나 개인정보를 받지 않습니다. ${
+                contact.name ? `${contact.name} ${contact.phoneDisplay}` : "전화"
+              } 또는 인스타그램 DM으로 편하게 신청·문의해 주세요.`
             : "이 프로그램은 이미 진행이 끝났습니다. 다음 일정이 열리면 프로그램 페이지와 인스타그램으로 안내합니다."}
         </p>
       </div>
@@ -78,9 +81,11 @@ export default function Apply({ id }: { id: string }) {
           {program.registrationOpen ? (
             <>
               <div className="contact-actions">
-                <a className="button" href={CONTACT.phoneHref}>
+                <a className="button" href={contact.phoneHref}>
                   <Phone size={19} aria-hidden="true" />
-                  전화 문의 {CONTACT.phoneDisplay}
+                  {contact.name
+                    ? `${contact.name} ${contact.phoneDisplay}`
+                    : `전화 문의 ${contact.phoneDisplay}`}
                 </a>
                 <a
                   className="button button-outline"
@@ -125,8 +130,10 @@ export default function Apply({ id }: { id: string }) {
             <li>
               <strong>전화 또는 DM</strong>
               <span>
-                {CONTACT.phoneDisplay}로 전화하시거나 인스타그램 {CONTACT.instagramHandle}로 DM을
-                보내 주세요.
+                {contact.name
+                  ? `${contact.name} ${contact.phoneDisplay}`
+                  : contact.phoneDisplay}
+                로 전화하시거나 인스타그램 {CONTACT.instagramHandle}로 DM을 보내 주세요.
               </span>
             </li>
             <li>

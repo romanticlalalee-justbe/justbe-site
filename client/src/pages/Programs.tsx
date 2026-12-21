@@ -14,8 +14,9 @@ import {
   CONTACT,
   getProgramBrandName,
   getProgramBrandPath,
+  getProgramContact,
+  getProgramDateLabel,
   getProgramLine,
-  formatDate,
   formatTimeLine,
   type Program,
 } from "@/lib/data";
@@ -265,7 +266,7 @@ function Calendar({
                     className="calendar-event"
                     href={`/programs/${p.id}`}
                     key={p.id}
-                    aria-label={`${formatDate(p.date)} ${p.time} ${p.title}`}
+                    aria-label={`${getProgramDateLabel(p)} ${p.time} ${p.title}`}
                   >
                     {p.time}
                     <br />
@@ -292,6 +293,7 @@ export function ProgramDetail({ id }: { id: string }) {
   if (!program) return <NotFound />;
   const publicBrandName = getProgramBrandName(program);
   const publicBrandPath = getProgramBrandPath(program);
+  const contact = getProgramContact(program);
   const curriculum = (program.curriculum || "")
     .split("\n")
     .map(line => line.trim())
@@ -354,7 +356,7 @@ export function ProgramDetail({ id }: { id: string }) {
 
           {curriculum.length > 0 && (
             <div className="program-block">
-              <h3>8주 실전 커리큘럼</h3>
+              <h3>{curriculum.length}회차 커리큘럼</h3>
               <ol className="program-curriculum">
                 {curriculum.map(item => (
                   <li key={item.head}>
@@ -392,7 +394,7 @@ export function ProgramDetail({ id }: { id: string }) {
           <dl>
             <div>
               <dt>일정</dt>
-              <dd>{formatDate(program.date)}</dd>
+              <dd>{getProgramDateLabel(program)}</dd>
             </div>
             {formatTimeLine(program) && (
               <div>
@@ -436,11 +438,21 @@ export function ProgramDetail({ id }: { id: string }) {
                 <ArrowUpRight size={20} />
               </Link>
               <p>
-                전화 {CONTACT.phoneDisplay}
+                {contact.name && (
+                  <>
+                    <strong>{contact.name}</strong>
+                    <br />
+                  </>
+                )}
+                전화 {contact.phoneDisplay}
                 <br />
                 인스타그램 {CONTACT.instagramHandle} DM
-                <br />
-                {program.contactNote?.replace(/^신청 및 문의:\s*/, "")}
+                {program.contactNote && (
+                  <>
+                    <br />
+                    {program.contactNote.replace(/^(?:수강\s*)?신청 및 문의\s*[:：]\s*/, "")}
+                  </>
+                )}
               </p>
             </>
           ) : (

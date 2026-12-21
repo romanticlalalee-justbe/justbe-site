@@ -53,6 +53,10 @@ content:
         required: true
         options:
           format: yyyy-MM-dd
+      - name: dateLabel
+        label: 일정 표시 문구 (선택)
+        type: string
+        description: "날짜 대신 화면에 표시할 문구입니다. 예) 2027년 1월 ~ 2월 말. 비워 두면 위 날짜가 '2027년 1월 12일 (화)'처럼 표시됩니다."
       - name: time
         label: 시간
         type: string
@@ -112,6 +116,14 @@ content:
         options:
           multiple: true
         description: 상세 페이지 아래에 함께 보여줄 포스터 · 커리큘럼 이미지입니다.
+      - name: contactName
+        label: 신청 · 문의처 이름 (선택)
+        type: string
+        description: "예) 해오름국어논술학원. 적으면 신청·문의 페이지와 상세 페이지에 이 이름이 함께 표시됩니다. 비워 두면 JUST BE 대표 번호로 안내합니다."
+      - name: contactPhone
+        label: 신청 · 문의 전화번호 (선택)
+        type: string
+        description: "예) 031-947-8660. 비워 두면 010-4300-2650으로 연결됩니다."
       - name: contactNote
         label: 신청 · 문의 안내
         type: text

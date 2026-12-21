@@ -48,6 +48,12 @@ export interface Program {
   registrationOpen?: boolean;
   /** 상세 페이지에 함께 보여줄 추가 포스터 이미지 */
   posters?: string[];
+  /** date 대신 화면에 표시할 일정 문구 (예: 2027년 1월 ~ 2월 말) */
+  dateLabel?: string;
+  /** 프로그램별 신청·문의처 이름 (예: 해오름국어논술학원) */
+  contactName?: string;
+  /** 프로그램별 신청·문의 전화번호 (없으면 CONTACT.phoneDisplay 사용) */
+  contactPhone?: string;
   contactNote?: string;
   publicationStatus?: PublicationStatus;
 }
@@ -219,4 +225,26 @@ export function formatDate(date: string) {
 
 export function formatTimeLine(program: Pick<Program, "time" | "duration">) {
   return [program.time, program.duration].filter(Boolean).join(" · ");
+}
+
+/** 일정 표시 — dateLabel이 있으면 그 문구를, 없으면 날짜를 형식에 맞춰 표시 */
+export function getProgramDateLabel(program: Pick<Program, "date" | "dateLabel">) {
+  return program.dateLabel?.trim() || formatDate(program.date);
+}
+
+/** 전화번호를 tel: 링크로 변환 (010-4300-2650 → tel:+821043002650) */
+export function phoneToHref(phone: string) {
+  const digits = phone.replace(/[^\d]/g, "");
+  if (!digits) return CONTACT.phoneHref;
+  return digits.startsWith("0") ? `tel:+82${digits.slice(1)}` : `tel:${digits}`;
+}
+
+/** 프로그램별 신청·문의 전화번호 (지정하지 않으면 JUST BE 대표 번호) */
+export function getProgramContact(program: Pick<Program, "contactName" | "contactPhone">) {
+  const phoneDisplay = program.contactPhone?.trim() || CONTACT.phoneDisplay;
+  return {
+    name: program.contactName?.trim() || "",
+    phoneDisplay,
+    phoneHref: phoneToHref(phoneDisplay),
+  };
 }
