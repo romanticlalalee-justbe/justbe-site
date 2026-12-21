@@ -22,7 +22,7 @@ const steps = [
     number: "01",
     title: "GitHub로 로그인",
     description:
-      "새 탭에서 'Sign in with GitHub'를 누르고 주리님의 GitHub 계정으로 로그인합니다. (Gmail로 만든 계정이면 Google 로그인으로 이어서 로그인할 수 있어요.) 처음 한 번만 JUST BE 저장소(justbe-site) 접근을 허용하면 됩니다.",
+      "새 탭에서 'Sign in with GitHub'를 누르고 주리님의 GitHub 계정으로 로그인합니다. (Gmail로 만든 계정이면 Google 로그인으로 이어서 로그인할 수 있어요.) 처음 한 번만 Pages CMS가 justbe-site 저장소에 접근하도록 허용하면, 다음부터는 바로 열립니다.",
     icon: Github,
   },
   {
