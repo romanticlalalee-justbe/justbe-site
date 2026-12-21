@@ -1,0 +1,303 @@
+.admin-page {
+  color: #242820;
+  padding-top: 70px;
+  padding-bottom: 80px;
+}
+
+.admin-header {
+  border-bottom: 1px solid #bfc2b5;
+  padding-bottom: 38px;
+}
+.admin-header .eyebrow {
+  color: #626b59;
+  margin: 0 0 24px;
+  letter-spacing: 0.13em;
+}
+.admin-header h1 {
+  color: #38432f;
+  font-size: clamp(2.4rem, 5.2vw, 3.9rem);
+  line-height: 1.08;
+  letter-spacing: -0.05em;
+  margin: 0 0 22px;
+}
+.admin-header h1 > span {
+  color: #9e9f7c;
+}
+.admin-lead {
+  color: #606557;
+  font-size: 1rem;
+  line-height: 1.9;
+}
+
+/* 바로가기 배너 */
+.admin-launch {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  margin-top: 38px;
+  padding: 36px 40px;
+  background: #38432f;
+  color: #f7f5ef;
+  border: 1px solid #38432f;
+}
+.admin-launch-label {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  color: #c9cfb9;
+  margin-bottom: 10px;
+}
+.admin-launch h2 {
+  font-size: 1.65rem;
+  letter-spacing: -0.04em;
+  margin: 0 0 10px;
+}
+.admin-launch p {
+  color: #dfe3d4;
+  font-size: 0.9rem;
+  line-height: 1.8;
+}
+.admin-launch-button {
+  flex-shrink: 0;
+  gap: 18px;
+  padding: 16px 28px;
+  min-height: 60px;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+.admin-launch-button:hover {
+  background: #e4e7d9;
+  color: #38432f;
+}
+
+/* 공통 섹션 */
+.admin-section {
+  margin-top: 58px;
+}
+.admin-section-heading {
+  margin-bottom: 24px;
+}
+.admin-section-heading .eyebrow {
+  margin-bottom: 10px;
+}
+.admin-section-heading h2 {
+  font-size: 1.6rem;
+  letter-spacing: -0.04em;
+  color: #38432f;
+}
+
+/* 3단계 */
+.admin-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid #bfc2b5;
+  border-bottom: 1px solid #bfc2b5;
+}
+.admin-step {
+  position: relative;
+  padding: 28px 28px 30px 0;
+}
+.admin-step + .admin-step {
+  padding-left: 28px;
+  border-left: 1px solid #d9dbcf;
+}
+.admin-step-number {
+  display: block;
+  font-size: 2.35rem;
+  line-height: 1;
+  color: #a9ad92;
+  letter-spacing: -0.03em;
+  margin-bottom: 18px;
+}
+.admin-step-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  margin-bottom: 12px;
+  border: 1px solid #c3c8b4;
+  border-radius: 50%;
+  color: #4d5841;
+  background: #edefe4;
+}
+.admin-step h3 {
+  font-size: 1.08rem;
+  color: #242820;
+  margin: 0 0 8px;
+  letter-spacing: -0.02em;
+}
+.admin-step p {
+  font-size: 0.86rem;
+  line-height: 1.85;
+  color: #62675b;
+}
+
+/* 편집 가능 항목 */
+.admin-edit-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.admin-edit-card {
+  padding: 26px 24px;
+  border: 1px solid #d5d8cb;
+  background: #fbfaf6;
+}
+.admin-edit-icon {
+  display: inline-flex;
+  color: #4d5841;
+  margin-bottom: 14px;
+}
+.admin-edit-card h3 {
+  font-size: 1.05rem;
+  margin: 0 0 8px;
+  color: #38432f;
+}
+.admin-edit-card p {
+  font-size: 0.85rem;
+  line-height: 1.85;
+  color: #62675b;
+}
+.admin-image-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 16px;
+  padding: 15px 19px;
+  border: 1px solid #d8ddcb;
+  background: #edefe4;
+  color: #4d5841;
+  font-size: 0.84rem;
+  line-height: 1.8;
+}
+.admin-image-note svg {
+  margin-top: 4px;
+}
+.admin-image-note strong {
+  color: #38432f;
+  font-weight: 600;
+}
+
+/* 알아 두세요 */
+.admin-notes {
+  margin-top: 52px;
+  padding: 30px 34px;
+  border: 1px solid #c9cdbd;
+  background: #f1f1e9;
+}
+.admin-notes-title {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  color: #38432f;
+  margin-bottom: 14px;
+}
+.admin-notes-title h2 {
+  font-family: "Noto Sans KR", sans-serif;
+  font-size: 0.98rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+.admin-notes ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.admin-notes li {
+  position: relative;
+  padding: 7px 0 7px 16px;
+  font-size: 0.86rem;
+  line-height: 1.85;
+  color: #545b4d;
+}
+.admin-notes li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 18px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #8e9a63;
+}
+.admin-notes strong {
+  color: #38432f;
+  font-weight: 600;
+}
+
+.admin-page code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.85em;
+  padding: 1px 5px;
+  background: #e5e8da;
+  color: #39442f;
+  border-radius: 3px;
+}
+
+.admin-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 34px;
+  margin-top: 40px;
+}
+
+@media (max-width: 1020px) {
+  .admin-launch {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .admin-launch-button {
+    justify-content: space-between;
+  }
+  .admin-steps {
+    grid-template-columns: 1fr;
+  }
+  .admin-step {
+    padding: 24px 0;
+  }
+  .admin-step + .admin-step {
+    padding-left: 0;
+    border-left: 0;
+    border-top: 1px solid #d9dbcf;
+  }
+  .admin-step-number {
+    font-size: 1.9rem;
+    margin-bottom: 10px;
+  }
+  .admin-edit-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .admin-page {
+    padding-top: 48px;
+    padding-bottom: 60px;
+  }
+  .admin-launch {
+    padding: 26px 22px;
+    margin-top: 28px;
+  }
+  .admin-launch h2 {
+    font-size: 1.35rem;
+  }
+  .admin-launch-button {
+    width: 100%;
+    padding: 14px 20px;
+    font-size: 0.88rem;
+  }
+  .admin-notes {
+    padding: 24px 20px;
+  }
+  .admin-section {
+    margin-top: 44px;
+  }
+}

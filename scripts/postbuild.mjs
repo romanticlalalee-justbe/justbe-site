@@ -5,6 +5,8 @@
 //    dist/<path>/index.html so GitHub Pages answers direct requests (e.g.
 //    /programs, /magazine/aamoo-interview) with HTTP 200 instead of 404.
 // 3) Netlify / Cloudflare Pages read _redirects from the publish directory.
+// 4) /admin is intentionally left out of sitemap.xml; emit dist/admin/index.html
+//    here so the private admin page also answers with HTTP 200.
 import { copyFile, writeFile, access, readFile, mkdir } from "node:fs/promises";
 import path from "node:path";
 
@@ -17,7 +19,7 @@ await access(index);
 await copyFile(index, path.join(dist, "404.html"));
 await writeFile(path.join(dist, "_redirects"), "/*    /index.html   200\n", "utf-8");
 
-const routes = [];
+const routes = ["admin"];
 try {
   const xml = await readFile(sitemap, "utf-8");
   for (const match of xml.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)) {

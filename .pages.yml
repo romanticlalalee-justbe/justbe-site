@@ -1,0 +1,330 @@
+# JUST BE(저스트비) 공식 홈페이지 — Pages CMS 설정
+# https://app.pagescms.org/romanticlalalee-justbe/justbe-site 에서 이 저장소의
+# 프로그램 · 매거진 · 활동 갤러리 내용과 이미지를 직접 편집할 수 있습니다.
+# 저장하면 GitHub(main 브랜치)에 자동 커밋되고, 약 1분 뒤 justbe.co.kr에 반영됩니다.
+
+media:
+  # 사이트 이미지가 들어 있는 폴더 (예: client/public/images/foo.jpg → /images/foo.jpg)
+  input: client/public/images
+  output: /images
+
+content:
+  # ─────────────────────────────────────────────────────────────
+  #  1) 프로그램 관리 — client/src/content/programs.json
+  # ─────────────────────────────────────────────────────────────
+  - name: programs
+    label: 프로그램 관리
+    icon: Calendar03
+    type: file
+    path: client/src/content/programs.json
+    list: true
+    fields:
+      - name: title
+        label: 제목
+        type: string
+        required: true
+      - name: category
+        label: 카테고리 (부제)
+        type: string
+        required: true
+        description: 카드 제목 위에 표시되는 짧은 분류입니다. 예) 비즈니스 액팅, 북살롱, 단편영화
+      - name: brand
+        label: 라인업
+        type: select
+        required: true
+        default: club
+        options:
+          values:
+            - value: club
+              label: JB CLUB
+            - value: movement
+              label: JB ACADEMY · 연기
+            - value: coaching
+              label: JB ACADEMY · 코칭
+        description: JB STUDIO로 보이게 하려면 라인업을 'JB ACADEMY · 연기'로 두고 카테고리에 '영화' 또는 '작품 제작'을 넣어 주세요.
+      - name: registrationOpen
+        label: 모집 중 여부
+        type: boolean
+        default: false
+        description: 켜면 홈과 프로그램 목록에 '모집 중'으로 표시되고 신청·문의 페이지가 열립니다.
+      - name: date
+        label: 날짜
+        type: date
+        required: true
+        options:
+          format: yyyy-MM-dd
+      - name: time
+        label: 시간
+        type: string
+        description: 예) 11:00 ~ 14:00
+      - name: duration
+        label: 진행 기간 · 회차
+        type: string
+        description: 예) 매주 화요일 · 3시간 · 총 8주
+      - name: place
+        label: 장소
+        type: string
+        required: true
+      - name: capacity
+        label: 정원 (명)
+        type: number
+        default: 0
+        description: 0이면 정원 표시를 숨깁니다.
+      - name: audience
+        label: 대상
+        type: string
+      - name: fee
+        label: 참가비
+        type: string
+      - name: deliveryFormat
+        label: 진행 방식
+        type: string
+      - name: includes
+        label: 포함 사항
+        type: string
+      - name: description
+        label: 소개 · 요약
+        type: text
+        required: true
+      - name: learningOutcomes
+        label: 이런 것을 배우고 가져갑니다
+        type: text
+      - name: curriculum
+        label: 커리큘럼
+        type: text
+        description: "한 줄에 한 회차씩 적습니다. '회차 제목 | 세부 내용' 형식으로 | 로 구분해 주세요."
+      - name: image
+        label: 대표 이미지
+        type: image
+      - name: imageFit
+        label: 대표 이미지 표시 방식
+        type: select
+        default: cover
+        options:
+          values:
+            - value: cover
+              label: 카드에 꽉 채우기
+            - value: contain
+              label: 포스터 전체 보이기 (세로형 포스터)
+      - name: posters
+        label: 추가 포스터 이미지
+        type: image
+        options:
+          multiple: true
+        description: 상세 페이지 아래에 함께 보여줄 포스터 · 커리큘럼 이미지입니다.
+      - name: contactNote
+        label: 신청 · 문의 안내
+        type: text
+      - name: publicationStatus
+        label: 공개 상태
+        type: select
+        default: published
+        options:
+          values:
+            - value: published
+              label: 공개
+            - value: draft
+              label: 임시저장 (사이트에 숨김)
+            - value: archived
+              label: 보관 (사이트에 숨김)
+      - name: id
+        label: 고유 ID (주소용)
+        type: string
+        required: true
+        pattern: "^[a-z0-9-]+$"
+        description: "프로그램 주소 /programs/아이디 에 쓰입니다. 영문 소문자·숫자·하이픈(-)만, 다른 프로그램과 겹치지 않게 입력하세요. 예) bni-acting-8week"
+
+  # ─────────────────────────────────────────────────────────────
+  #  2) 매거진 · 인사이트 — client/src/content/magazine.json
+  # ─────────────────────────────────────────────────────────────
+  - name: magazine
+    label: 매거진 · 인사이트
+    icon: News01
+    type: file
+    path: client/src/content/magazine.json
+    list: true
+    fields:
+      - name: title
+        label: 제목
+        type: text
+        required: true
+        description: 제목 안에서 줄을 바꾸고 싶으면 Enter를 눌러 두 줄로 나눌 수 있습니다.
+      - name: category
+        label: 카테고리
+        type: select
+        required: true
+        default: INSIGHT
+        options:
+          values:
+            - value: INSIGHT
+              label: 인사이트
+            - value: INTERVIEW
+              label: 인터뷰
+            - value: ESSAY
+              label: 에세이
+            - value: "THINK BIG"
+              label: 롱블랙 인사이트
+            - value: GROWTH
+              label: 배움과 성장
+            - value: "ART & CULTURE"
+              label: 예술과 문화
+            - value: LIFESTYLE
+              label: 라이프스타일
+      - name: date
+        label: 날짜
+        type: date
+        required: true
+        options:
+          format: yyyy.MM.dd
+      - name: excerpt
+        label: 요약 (한두 문장)
+        type: text
+        required: true
+      - name: image
+        label: 대표 이미지
+        type: image
+      - name: body
+        label: 본문 문단
+        type: text
+        list: true
+        description: 문단 하나씩 추가하세요. 한 문단 안의 줄바꿈은 그대로 유지됩니다.
+      - name: practicalApplication
+        label: 오늘의 실천
+        type: text
+        description: 입력하면 본문 아래 '오늘의 실천' 박스로 표시됩니다.
+      - name: links
+        label: 함께 보기 링크
+        type: object
+        list: true
+        fields:
+          - name: label
+            label: 링크 이름
+            type: string
+            required: true
+          - name: url
+            label: 주소(URL)
+            type: string
+            required: true
+      - name: series
+        label: 시리즈
+        type: string
+        description: "'롱블랙 인사이트'라고 적으면 매거진 상단 주간 코너 카드에 연결됩니다."
+      - name: corner
+        label: 코너명
+        type: string
+        description: 예) 롱블랙 인사이트 · VOL. 001
+      - name: relatedProgramId
+        label: 연결 프로그램 ID (선택)
+        type: string
+      - name: sourceNote
+        label: 출처 · 인용 안내
+        type: text
+      - name: publicationStatus
+        label: 공개 상태
+        type: select
+        default: published
+        options:
+          values:
+            - value: published
+              label: 공개
+            - value: draft
+              label: 임시저장 (사이트에 숨김)
+            - value: archived
+              label: 보관 (사이트에 숨김)
+      - name: id
+        label: 고유 ID (주소용)
+        type: string
+        required: true
+        pattern: "^[a-z0-9-]+$"
+        description: "글 주소 /magazine/아이디 에 쓰입니다. 영문 소문자·숫자·하이픈(-)만, 다른 글과 겹치지 않게 입력하세요. 예) magic-of-words"
+
+  # ─────────────────────────────────────────────────────────────
+  #  3) 활동 갤러리 사진 — client/src/content/gallery.json
+  # ─────────────────────────────────────────────────────────────
+  - name: gallery
+    label: 활동 갤러리 사진
+    icon: Image01
+    type: file
+    path: client/src/content/gallery.json
+    list: true
+    fields:
+      - name: title
+        label: 제목
+        type: string
+        required: true
+      - name: category
+        label: 카테고리 (활동 유형)
+        type: string
+        required: true
+        description: "예) JB Acting Movement, 연극, 단편영화. 같은 값끼리 갤러리에서 묶여 보입니다."
+      - name: summary
+        label: 캡션
+        type: text
+        required: true
+        description: 사진 아래와 크게 보기 화면에 표시되는 설명입니다.
+      - name: image
+        label: 사진
+        type: image
+        required: true
+      - name: date
+        label: 날짜 (선택)
+        type: date
+        default: ""
+        options:
+          format: yyyy.MM.dd
+        description: 비워 두면 날짜 표시가 없습니다.
+      - name: body
+        label: 상세 설명 문단 (선택)
+        type: text
+        list: true
+      - name: publicationStatus
+        label: 공개 상태
+        type: select
+        default: published
+        options:
+          values:
+            - value: published
+              label: 공개
+            - value: draft
+              label: 임시저장 (사이트에 숨김)
+            - value: archived
+              label: 보관 (사이트에 숨김)
+      - name: id
+        label: 고유 ID
+        type: string
+        required: true
+        pattern: "^[a-z0-9-]+$"
+        description: "사진을 구분하는 값입니다. 영문 소문자·숫자·하이픈(-)만, 다른 사진과 겹치지 않게 입력하세요. 예) jb-gallery-15"
+      - name: kind
+        label: 종류 (내부용)
+        type: select
+        hidden: true
+        default: portfolio
+        options:
+          values:
+            - value: portfolio
+              label: 활동 갤러리 사진
+            - value: notice
+              label: 공지
+            - value: testimonial
+              label: 후기
+      - name: mediaUrl
+        label: 영상 주소 (내부용)
+        type: string
+        hidden: true
+        default: ""
+      - name: displayName
+        label: 표시 이름 (내부용)
+        type: string
+        hidden: true
+        default: ""
+      - name: displayConsent
+        label: 게시 동의 (내부용)
+        type: boolean
+        hidden: true
+        default: false
+
+# 폼에 없는 키가 있어도 저장할 때 지우지 않도록 병합 모드 사용
+settings:
+  content:
+    merge: true

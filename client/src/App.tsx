@@ -10,6 +10,7 @@ import Programs, { ProgramDetail } from "./pages/Programs";
 import Apply from "./pages/Apply";
 import Join from "./pages/Join";
 import Corporate from "./pages/Corporate";
+import Admin from "./pages/Admin";
 import NotFound from "./pages/NotFound";
 
 const Gallery = lazy(() => import("./pages/Gallery"));
@@ -54,6 +55,7 @@ export default function App() {
               <Route path="/magazine/:id">
                 {params => <ArticlePage id={params.id} />}
               </Route>
+              <Route path="/admin" component={Admin} />
               <Route path="/404" component={NotFound} />
               <Route component={NotFound} />
             </Switch>
