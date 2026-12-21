@@ -1,0 +1,155 @@
+.instagram-section {
+  padding-top: 40px;
+  padding-bottom: 92px;
+}
+
+.instagram-brand-section {
+  padding: 52px 0 64px;
+}
+
+.instagram-heading > p {
+  max-width: 420px;
+}
+
+.instagram-profile-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: 22px;
+}
+
+.instagram-profile-grid-single {
+  max-width: 540px;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.instagram-profile-card {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid #d9dbcf;
+  background: #fbfaf6;
+}
+
+.instagram-profile-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  min-height: 76px;
+  margin-bottom: 12px;
+}
+
+.instagram-profile-heading h3 {
+  font-size: 1rem;
+  letter-spacing: -0.025em;
+}
+
+.instagram-profile-heading p {
+  margin-top: 5px;
+  font-size: 0.77rem;
+}
+
+.instagram-profile-heading svg {
+  color: #67734f;
+  margin-top: 2px;
+  flex: 0 0 auto;
+}
+
+.instagram-embed-viewport {
+  width: 100%;
+  min-height: 180px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-inline: contain;
+  border-top: 1px solid #e5e6dc;
+  border-bottom: 1px solid #e5e6dc;
+}
+
+.instagram-embed-viewport blockquote.instagram-media {
+  width: 100%;
+  max-width: 540px;
+  margin: 0 auto !important;
+  background: #fbfaf6;
+}
+
+.instagram-embed-viewport blockquote.instagram-media > a {
+  display: block;
+  min-height: 178px;
+  padding: 22px 16px;
+  color: #48543b;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+
+.instagram-profile-link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  margin-top: 12px;
+  font-size: 0.78rem;
+  color: #445238;
+  border-bottom: 1px solid #aeb69e;
+}
+
+.instagram-profile-link:hover {
+  color: #65744e;
+}
+
+.instagram-disclaimer {
+  max-width: 540px;
+  margin-top: 16px;
+  font-size: 0.73rem;
+  line-height: 1.8;
+}
+
+@media (max-width: 1000px) {
+  .instagram-profile-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .instagram-profile-grid-single {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 680px) {
+  .instagram-section {
+    padding: 54px 20px 64px;
+  }
+
+  .instagram-brand-section {
+    padding: 42px 0 50px;
+  }
+
+  .instagram-heading {
+    display: block;
+    margin-bottom: 25px;
+  }
+
+  .instagram-heading > p {
+    margin-top: 12px;
+    font-size: 0.86rem;
+  }
+
+  .instagram-profile-grid,
+  .instagram-profile-grid-single {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .instagram-profile-card {
+    padding: 16px;
+  }
+
+  .instagram-profile-heading {
+    min-height: 64px;
+  }
+
+  .instagram-embed-viewport blockquote.instagram-media {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+}
