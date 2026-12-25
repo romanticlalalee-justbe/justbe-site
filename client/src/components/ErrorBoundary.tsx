@@ -23,7 +23,7 @@ export default class ErrorBoundary extends Component<Props, State> {
             <p>
               잠시 후 다시 시도해 주세요.
               <br />
-              새로고침해도 문제가 계속되면 인스타그램 @actress_lala로 알려주세요.
+              새로고침해도 문제가 계속되면 인스타그램 @jb_just_be로 알려주세요.
             </p>
             <button className="button" onClick={() => window.location.reload()}>
               <RotateCcw size={19} />

@@ -19,9 +19,9 @@ export type ShowcaseKind = "portfolio" | "notice" | "testimonial";
 export const CONTACT = {
   phoneDisplay: "010-4300-2650",
   phoneHref: "tel:+821043002650",
-  instagramHandle: "@actress_lala",
-  instagramUrl: "https://www.instagram.com/actress_lala/",
-  instagramDmUrl: "https://ig.me/m/actress_lala",
+  instagramHandle: "@jb_just_be",
+  instagramUrl: "https://www.instagram.com/jb_just_be/",
+  instagramDmUrl: "https://ig.me/m/jb_just_be",
 };
 
 export interface Program {
