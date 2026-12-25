@@ -1235,7 +1235,7 @@ textarea {
   font-size: 0.9rem;
 }
 .about-founder {
-  max-width: 800px;
+  max-width: 1080px;
   margin: 60px auto 0;
   padding: 40px 0;
 }
@@ -3102,4 +3102,182 @@ textarea {
 .apply-steps span {
   color: #62675b;
   font-size: 0.88889rem;
+}
+
+/* Home brand philosophy section (brand mark + platform intro) */
+.brand-story-section {
+  max-width: 1360px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 100px 75px;
+  gap: 100px;
+  align-items: center;
+}
+.brand-story-mark {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  aspect-ratio: 5 / 4;
+  padding: 44px 40px 34px;
+  background: linear-gradient(160deg, #f1f2e8 0%, #e7e8dc 58%, #dde1d0 100%);
+  border: 1px solid #d5dac6;
+  overflow: hidden;
+}
+.brand-story-mark:before {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  right: -170px;
+  bottom: -60px;
+  border: 1px solid #aab497;
+  border-radius: 50%;
+}
+.brand-story-mark > img {
+  position: relative;
+  display: block;
+  height: 68%;
+  width: auto;
+  max-width: 78%;
+  object-fit: contain;
+}
+.brand-story-caption {
+  position: relative;
+  font-size: 0.58rem;
+  letter-spacing: 0.18em;
+  color: #69775a;
+  text-align: center;
+}
+.brand-story-copy h2 {
+  font-size: 1.9rem;
+  line-height: 1.7;
+  letter-spacing: -0.045em;
+  margin-bottom: 24px;
+}
+.brand-story-copy > p {
+  font-size: 0.95rem;
+  margin-bottom: 18px;
+  line-height: 1.95;
+}
+.brand-story-copy > p.brand-story-lead {
+  color: #38432f;
+  font-size: 1.12rem;
+  line-height: 1.85;
+  font-weight: 500;
+}
+.brand-story-copy > p.brand-story-body {
+  font-size: 0.9rem;
+}
+
+/* About page founder story (photo + greeting moved from home) */
+.about-founder-head {
+  max-width: 800px;
+}
+.about-founder-story {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: 54px;
+  align-items: center;
+  margin-top: 46px;
+  padding-top: 46px;
+  border-top: 1px solid var(--line);
+}
+.about-founder-media {
+  background: #e7e8dc;
+  aspect-ratio: 5 / 4;
+  overflow: hidden;
+}
+.about-founder-media > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.about-founder-copy {
+  padding: 4px 0;
+}
+.about-founder-copy > p {
+  line-height: 1.95;
+  margin-bottom: 18px;
+}
+@media (max-width: 1100px) {
+  .brand-story-section {
+    gap: 55px;
+    padding: 75px 50px;
+  }
+  .about-founder-story {
+    gap: 40px;
+  }
+}
+@media (max-width: 850px) {
+  .brand-story-section {
+    padding: 65px 35px;
+    gap: 35px;
+  }
+  .brand-story-copy h2 {
+    font-size: 1.55rem;
+  }
+  .brand-story-copy > p {
+    font-size: 0.9rem;
+  }
+  .about-founder-story {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin-top: 34px;
+    padding-top: 34px;
+  }
+  .about-founder-media {
+    max-width: 560px;
+  }
+}
+@media (max-width: 600px) {
+  .brand-story-section {
+    grid-template-columns: 1fr;
+    padding: 55px 23px;
+    gap: 35px;
+  }
+  .brand-story-mark {
+    padding: 30px 26px 22px;
+    gap: 16px;
+  }
+  .brand-story-mark:before {
+    width: 210px;
+    height: 210px;
+    right: -120px;
+    bottom: -50px;
+  }
+  .brand-story-copy {
+    padding: 5px 4px;
+  }
+  .brand-story-copy h2 {
+    font-size: 1.65rem;
+  }
+  .brand-story-copy > p {
+    font-size: 0.95rem;
+    line-height: 2;
+  }
+  .brand-story-copy > p.brand-story-lead {
+    font-size: 1.08rem;
+  }
+  .brand-story-copy > p.brand-story-body {
+    font-size: 0.9rem;
+  }
+  .about-founder-story {
+    margin-top: 28px;
+    padding-top: 28px;
+  }
+  .about-founder-copy > p {
+    font-size: 0.95rem;
+  }
+  .about-founder-copy > p.founder-lead {
+    font-size: 1.08rem;
+  }
+  .about-founder-copy > p.founder-body {
+    font-size: 0.9rem;
+  }
 }

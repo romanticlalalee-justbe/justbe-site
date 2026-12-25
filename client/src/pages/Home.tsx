@@ -258,46 +258,36 @@ export default function Home() {
         )}
       </section>
 
-      <section className="founder-section">
-        <div className="founder-art">
+      <section className="brand-story-section">
+        <div className="brand-story-mark">
           <img
-            src={asset("/images/justbe-founder-stage.webp")}
-            alt="JUST BE 대표 이주리 프로필 사진"
-            width={2480}
-            height={1856}
+            src={asset("/images/just-be-logo.png")}
+            alt="JUST BE 로고"
+            width={507}
+            height={611}
             loading="lazy"
           />
+          <span className="brand-story-caption">JUST BE. JUST ACT. JUST LIVE.</span>
         </div>
-        <div className="founder-copy">
+        <div className="brand-story-copy">
           <span className="eyebrow">OUR PHILOSOPHY</span>
           <h2>
             삶이라는 무대 위에서,
             <br />
             가장 나다운 당신으로.
           </h2>
-          <p className="founder-lead">
-            안녕하세요, 배우이자 연출가, 그리고 사람의 가능성을 깨우는 이주리입니다.
+          <p className="brand-story-lead">
+            JUST BE(저스트비)는 삶과 예술, 배움이 만나는 라이프 플랫폼입니다.
           </p>
-          <p className="founder-body">
-            무대와 카메라 앞에서 수많은 작품을 마주하며 제가 배운 가장 큰 깨달음이 있습니다.
-            관객의 마음을 움직이는 것은 화려한 기교가 아니라, 한 사람의 단단한 존재감과 진심이
-            담긴 태도라는 사실입니다.
+          <p className="brand-story-body">
+            JUST BE · JUST ACT · JUST LIVE. 있는 그대로의 나를 발견하고, 생각을 넘어 표현하며,
+            함께 더 깊이 누리는 삶. 세 가지 시선이 저스트비의 다섯 브랜드로 이어집니다.
           </p>
-          <p className="founder-body">이제 그 현장의 온기와 에너지를 비즈니스와 삶의 무대로 확장합니다.</p>
-          <p className="founder-body">
-            JB클럽의 더 큰 지붕이 되어줄 이름, JUST BE(저스트비)는 사람과 예술이 만나 서로의
-            가능성을 응원하는 따뜻한 문화 공간을 지향합니다. 슬로건 'Just Be(있는 그대로
-            존재하라)'처럼, 각자가 이미 품고 있는 고유한 빛과 진심이 자연스럽게 드러나도록 곁에서
-            돕겠습니다.
-          </p>
-          <p className="founder-body">
+          <p className="brand-story-body">
             JB CLUB의 따뜻한 커뮤니티, JB ACADEMY의 표현과 배움, JB STUDIO의 작품, JB STYLE의
-            감각, JB LIFE의 여행과 이야기를 통해 다섯 가지 무대에서 따뜻하게 동행하겠습니다.
+            감각, JB LIFE의 여행과 이야기. 서로 다른 다섯 가지 무대가 하나의 철학으로 연결되어,
+            각자가 품고 있는 고유한 빛과 진심이 자연스럽게 드러나도록 곁에서 돕습니다.
           </p>
-          <div className="founder-sign">
-            <span>JUST BE 대표</span>
-            <strong>이주리</strong>
-          </div>
           <Link href="/about" className="text-link">
             ABOUT JUST BE <ArrowUpRight size={21} />
           </Link>
