@@ -1,226 +1,198 @@
 [
   {
-    "id": "jb-gallery-01",
-    "kind": "portfolio",
     "title": "JB 액팅 무브먼트 · 움직임 수업",
     "category": "JB Acting Movement",
     "summary": "몸의 감각을 깨우는 움직임 수업. 각자의 속도로 몸을 열어가는 시간입니다.",
     "image": "/images/gallery/jb-gallery-01.jpg",
-    "mediaUrl": "",
+    "date": "",
     "body": [
       "JB 액팅 무브먼트 정규 워크숍의 움직임 수업 현장입니다."
     ],
-    "displayName": "",
-    "date": "",
     "publicationStatus": "published",
+    "id": "jb-gallery-01",
+    "kind": "portfolio",
     "displayConsent": false
   },
   {
-    "id": "jb-gallery-02",
-    "kind": "portfolio",
     "title": "JB 액팅 무브먼트 · 연기 워크숍",
     "category": "JB Acting Movement",
     "summary": "마주 보고 호흡을 맞추는 연기 워크숍의 한 장면.",
     "image": "/images/gallery/jb-gallery-02.jpg",
-    "mediaUrl": "",
+    "date": "",
     "body": [
       "파트너와 눈을 맞추며 감정을 나누는 워크숍 장면입니다."
     ],
-    "displayName": "",
-    "date": "",
     "publicationStatus": "published",
+    "id": "jb-gallery-02",
+    "kind": "portfolio",
     "displayConsent": false
   },
   {
-    "id": "jb-gallery-03",
-    "kind": "portfolio",
     "title": "JB 액팅 무브먼트 · 워크숍 단체 사진",
     "category": "JB Acting Movement",
     "summary": "워크숍을 마친 참가자들과 함께한 기념 사진.",
     "image": "/images/gallery/jb-gallery-03.jpg",
-    "mediaUrl": "",
+    "date": "",
     "body": [
       "수업을 마친 참가자들이 함께한 단체 사진입니다."
     ],
-    "displayName": "",
-    "date": "",
     "publicationStatus": "published",
+    "id": "jb-gallery-03",
+    "kind": "portfolio",
     "displayConsent": false
   },
   {
-    "id": "jb-gallery-04",
-    "kind": "portfolio",
     "title": "JB 액팅 무브먼트 · 수업을 마치며",
     "category": "JB Acting Movement",
     "summary": "한 해의 수업을 함께 마친 참가자들.",
     "image": "/images/gallery/jb-gallery-04.jpg",
-    "mediaUrl": "",
+    "date": "",
     "body": [
       "JB 액팅 무브먼트 수업의 마지막 날, 참가자들과 함께한 기록입니다."
     ],
-    "displayName": "",
-    "date": "",
     "publicationStatus": "published",
+    "id": "jb-gallery-04",
+    "kind": "portfolio",
     "displayConsent": false
   },
   {
-    "id": "jb-gallery-05",
-    "kind": "portfolio",
     "title": "단편영화 · 야외 촬영 현장",
     "category": "단편영화",
     "summary": "야외 로케이션에서 진행된 단편영화 촬영 현장.",
     "image": "/images/gallery/jb-gallery-05.jpg",
-    "mediaUrl": "",
+    "date": "",
     "body": [
       "카메라와 스태프가 함께한 야외 촬영 현장입니다."
     ],
-    "displayName": "",
-    "date": "",
     "publicationStatus": "published",
+    "id": "jb-gallery-05",
+    "kind": "portfolio",
     "displayConsent": false
   },
   {
-    "id": "jb-gallery-06",
-    "kind": "portfolio",
     "title": "단편영화 · 촬영 컷",
     "category": "단편영화",
     "summary": "촬영 현장의 배우들.",
     "image": "/images/gallery/jb-gallery-06.jpg",
-    "mediaUrl": "",
+    "date": "",
     "body": [
       "단편영화 촬영 중 배우들의 모습입니다."
     ],
-    "displayName": "",
-    "date": "",
     "publicationStatus": "published",
+    "id": "jb-gallery-06",
+    "kind": "portfolio",
     "displayConsent": false
   },
   {
-    "id": "jb-gallery-07",
-    "kind": "portfolio",
     "title": "단편영화 <제비연> 촬영 현장",
     "category": "단편영화",
     "summary": "시니어 배우들의 이야기를 담은 단편영화 촬영 현장.",
     "image": "/images/gallery/jb-gallery-07.jpg",
-    "mediaUrl": "",
+    "date": "",
     "body": [
       "JB 액팅 무브먼트 단편영화 <제비연> 촬영 현장입니다."
     ],
-    "displayName": "",
-    "date": "",
     "publicationStatus": "published",
+    "id": "jb-gallery-07",
+    "kind": "portfolio",
     "displayConsent": false
   },
   {
-    "id": "jb-gallery-08",
-    "kind": "portfolio",
     "title": "단편영화 상영회 현장",
     "category": "단편영화",
     "summary": "단편영화 상영회가 열린 현장.",
     "image": "/images/gallery/jb-gallery-08.jpg",
-    "mediaUrl": "",
+    "date": "",
     "body": [
       "JB 액팅 무브먼트 단편영화 상영회 현장입니다."
     ],
-    "displayName": "",
-    "date": "",
     "publicationStatus": "published",
+    "id": "jb-gallery-08",
+    "kind": "portfolio",
     "displayConsent": false
   },
   {
-    "id": "jb-gallery-09",
-    "kind": "portfolio",
     "title": "단편영화 · 야외 촬영 준비",
     "category": "단편영화",
     "summary": "야외 촬영을 준비하는 현장.",
     "image": "/images/gallery/jb-gallery-09.jpg",
-    "mediaUrl": "",
+    "date": "",
     "body": [
       "야외 촬영 세트와 배우의 모습입니다."
     ],
-    "displayName": "",
-    "date": "",
     "publicationStatus": "published",
+    "id": "jb-gallery-09",
+    "kind": "portfolio",
     "displayConsent": false
   },
   {
-    "id": "jb-gallery-10",
-    "kind": "portfolio",
     "title": "연극 <거의, 다 왔다> · 무대",
     "category": "연극",
     "summary": "각본·연출 이주리, 연극 <거의, 다 왔다>의 무대 장면.",
     "image": "/images/gallery/jb-gallery-10.jpg",
-    "mediaUrl": "",
+    "date": "",
     "body": [
       "2026년 11월 공연한 연극 <거의, 다 왔다>(제비연극)의 무대입니다. 각본·연출 이주리."
     ],
-    "displayName": "",
-    "date": "",
     "publicationStatus": "published",
+    "id": "jb-gallery-10",
+    "kind": "portfolio",
     "displayConsent": false
   },
   {
-    "id": "jb-gallery-11",
-    "kind": "portfolio",
     "title": "연극 <거의, 다 왔다> · 무대 세트와 조명",
     "category": "연극",
     "summary": "공연을 위해 꾸민 무대 세트와 조명.",
     "image": "/images/gallery/jb-gallery-11.jpg",
-    "mediaUrl": "",
+    "date": "",
     "body": [
       "연극 <거의, 다 왔다>의 무대 세트와 조명입니다."
     ],
-    "displayName": "",
-    "date": "",
     "publicationStatus": "published",
+    "id": "jb-gallery-11",
+    "kind": "portfolio",
     "displayConsent": false
   },
   {
-    "id": "jb-gallery-12",
-    "kind": "portfolio",
     "title": "연극 <거의, 다 왔다> · 티켓박스",
     "category": "연극",
     "summary": "공연장 티켓박스에 걸린 <거의, 다 왔다> 포스터.",
     "image": "/images/gallery/jb-gallery-12.jpg",
-    "mediaUrl": "",
+    "date": "",
     "body": [
       "2026년 11월 6일~8일 공연한 연극 <거의, 다 왔다>(제비연극)의 포스터입니다. 각본·연출 이주리."
     ],
-    "displayName": "",
-    "date": "",
     "publicationStatus": "published",
+    "id": "jb-gallery-12",
+    "kind": "portfolio",
     "displayConsent": false
   },
   {
-    "id": "jb-gallery-13",
-    "kind": "portfolio",
     "title": "연극 <거의, 다 왔다> · 배우의 장면",
     "category": "연극",
     "summary": "무대 위 두 배우의 연기 장면.",
     "image": "/images/gallery/jb-gallery-13.jpg",
-    "mediaUrl": "",
+    "date": "",
     "body": [
       "연극 <거의, 다 왔다>의 한 장면입니다."
     ],
-    "displayName": "",
-    "date": "",
     "publicationStatus": "published",
+    "id": "jb-gallery-13",
+    "kind": "portfolio",
     "displayConsent": false
   },
   {
+    "title": "연극 <거의, 다 왔다> · 공연포스터",
+    "category": "연극",
+    "summary": "공연 포스터",
+    "image": "/images/1791699175510.jpg",
+    "date": "2026.11.06",
+    "body": [
+      "거의 다 왔다. 를 설명하는 포스터"
+    ],
+    "publicationStatus": "published",
     "id": "jb-gallery-14",
     "kind": "portfolio",
-    "title": "연극 <거의, 다 왔다> · 공연을 마치고",
-    "category": "연극",
-    "summary": "공연을 마친 배우와 관객이 함께한 기념 사진.",
-    "image": "/images/gallery/jb-gallery-14.jpg",
-    "mediaUrl": "",
-    "body": [
-      "공연 후 관객과 배우가 함께한 단체 사진입니다."
-    ],
-    "displayName": "",
-    "date": "",
-    "publicationStatus": "published",
     "displayConsent": false
   }
 ]
