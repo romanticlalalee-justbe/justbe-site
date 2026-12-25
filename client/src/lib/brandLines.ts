@@ -55,7 +55,7 @@ export const brandLines: BrandLine[] = [
     category: "STYLE · 패션과 뷰티",
     description: "저스트비 감성의 의류·가방·소품 굿즈 및 스타일·뷰티 라이프",
     detail: "나를 표현하는 감각과 일상의 아름다움을 함께 탐색합니다. 의류·가방·소품과 스타일·뷰티 콘텐츠를 준비하는 영역입니다.",
-    image: "/images/coaching.jpg",
+    image: "/images/style.jpg",
     activities: ["스타일과 자기표현", "뷰티 라이프", "의류와 가방", "저스트비 감성 굿즈"],
     legacyProgramBrands: [],
   },
