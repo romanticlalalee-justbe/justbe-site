@@ -85,7 +85,7 @@ export default function BrandLinePage({ id }: { id?: string }) {
           </Link>
         </div>
       </section>
-      {line.id === "club" && <InstagramProfile username="jb_club_growingup" />}
+      {line.id === "club" && <InstagramProfile username="jb_just_be" />}
       {line.id === "academy" && <InstagramProfile username="jb_acting_movement" />}
     </main>
   );

@@ -12,14 +12,14 @@ declare global {
   }
 }
 
-type InstagramUsername = "jb_acting_movement" | "jb_club_growingup";
+type InstagramUsername = "jb_acting_movement" | "jb_just_be";
 
 const profiles: Record<InstagramUsername, { name: string; label: string }> = {
   jb_acting_movement: {
     name: "JB ACADEMY",
     label: "연기와 창작의 무대",
   },
-  jb_club_growingup: {
+  jb_just_be: {
     name: "JB CLUB",
     label: "함께 성장하는 라이프스타일",
   },
