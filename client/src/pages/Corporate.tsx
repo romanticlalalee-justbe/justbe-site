@@ -1,4 +1,4 @@
-import { Instagram, Phone } from "lucide-react";
+import { ClipboardList, Instagram, Phone } from "lucide-react";
 import { CONTACT } from "@/lib/data";
 import { asset } from "@/lib/asset";
 import { usePageMeta } from "@/lib/usePageMeta";
@@ -99,7 +99,16 @@ export default function Corporate() {
             </div>
           </dl>
           <div className="contact-actions">
-            <a className="button" href={CONTACT.phoneHref}>
+            <a
+              className="button"
+              href={CONTACT.applyFormUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <ClipboardList size={19} aria-hidden="true" />
+              온라인 신청서 작성하기
+            </a>
+            <a className="button button-outline" href={CONTACT.phoneHref}>
               <Phone size={19} aria-hidden="true" />
               전화 문의 {CONTACT.phoneDisplay}
             </a>
@@ -114,8 +123,9 @@ export default function Corporate() {
             </a>
           </div>
           <p className="subtle-note">
-            홈페이지에서는 문의 내용을 저장하거나 발송하지 않으며, 전화 또는 인스타그램 DM으로
-            직접 연결됩니다.
+            온라인 신청서의 신청 구분에서 '기업·단체 비즈니스 액팅/스피치 문의'를 선택하시거나,
+            전화 또는 인스타그램 DM으로 직접 연결됩니다. 입력하신 내용은 문의 응대 목적으로만
+            사용합니다.
           </p>
         </div>
       </div>

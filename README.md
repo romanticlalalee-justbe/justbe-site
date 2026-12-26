@@ -162,6 +162,6 @@ jobs:
 
 - **라우팅**: wouter. `/programs`, `/programs/:id`, `/apply/:id`, `/magazine`, `/magazine/:id`, `/gallery`, `/about`, `/brands/:id`, `/join`, `/corporate`, `/admin`. 기존 주소(`/acting`, `/coaching`, `/studio`, `/insight`, `/brands/movement`, `/brands/coaching`)는 리다이렉트로 호환.
 - **관리자**: `/admin`은 Pages CMS 바로가기·사용 안내 페이지입니다. Manus OAuth·이미지 업로드 API·서버(Express·Drizzle·MySQL) 등 기존 Manus 기능은 제거되었고, 콘텐츠 편집은 Pages CMS가 GitHub에 커밋(→ GitHub Actions 자동 배포)하는 방식입니다.
-- **신청·문의**: 가짜 결제/DB 저장 없이 `tel:+821043002650`과 `https://ig.me/m/jb_just_be`로 연결합니다. 홈페이지는 개인정보를 입력받지 않습니다.
+- **신청·문의**: 가짜 결제/DB 저장 없이 온라인 신청서(`CONTACT.applyFormUrl`, Google Forms), `tel:+821043002650`, `https://ig.me/m/jb_just_be`로 연결합니다. 온라인 신청서는 Google Forms로 접수되며 이름·연락처는 신청 확인 및 안내 연락 목적으로만 사용합니다. 홈페이지 자체는 결제를 진행하지 않습니다.
 - **SEO**: `client/index.html`에 기본 title·description·OG·Twitter 카드, 페이지 이동 시 `usePageMeta`로 문서 제목을 갱신합니다. 정적 HTML은 SPA 셸이라, 검색 노출을 더 강화하려면 추후 프리렌더(예: `vite-plugin-ssg`/`react-snap`)를 추가할 수 있습니다.
 - **디자인**: 기존 아이보리(`#f7f5ef`)·딥올리브(`#38432f`)·잉크(`#242820`), Cormorant Garamond + Noto Serif KR + Noto Sans KR, 5개 라인업 카드·갤러리·대표 소개·푸터를 유지했습니다.

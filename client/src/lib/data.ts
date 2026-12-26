@@ -15,13 +15,16 @@ export type ProgramLineId = "club" | "academy" | "studio" | "style" | "life";
 export type PublicationStatus = "draft" | "published" | "archived";
 export type ShowcaseKind = "portfolio" | "notice" | "testimonial";
 
-/** 공식 문의 채널 (신청·문의는 전화 또는 인스타그램 DM으로 연결) */
+/** 공식 문의 채널 (신청·문의는 온라인 신청서, 전화 또는 인스타그램 DM으로 연결) */
 export const CONTACT = {
   phoneDisplay: "010-4300-2650",
   phoneHref: "tel:+821043002650",
   instagramHandle: "@jb_just_be",
   instagramUrl: "https://www.instagram.com/jb_just_be/",
   instagramDmUrl: "https://ig.me/m/jb_just_be",
+  /** 온라인 신청서 (Google Forms) — JUST BE 회원 가입 및 프로그램 신청 */
+  applyFormUrl:
+    "https://docs.google.com/forms/d/e/1FAIpQLSfQ0nup3-flBrODfN65TRGaHJxtmq1sVh9RcjZOQgvz67d6ag/viewform",
 };
 
 export interface Program {

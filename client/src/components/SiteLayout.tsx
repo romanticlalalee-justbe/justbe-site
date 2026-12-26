@@ -165,6 +165,9 @@ export default function SiteLayout({ children }: { children: ReactNode }) {
             ))}
             <Link href="/corporate">기업교육 문의</Link>
             <Link href="/join">회원 안내</Link>
+            <a href={CONTACT.applyFormUrl} target="_blank" rel="noopener noreferrer">
+              온라인 신청서 작성하기
+            </a>
             <a href={CONTACT.phoneHref}>전화 문의 · {CONTACT.phoneDisplay}</a>
             <a href={CONTACT.instagramUrl} target="_blank" rel="noreferrer">
               인스타그램 · {CONTACT.instagramHandle}
@@ -206,6 +209,9 @@ export default function SiteLayout({ children }: { children: ReactNode }) {
             </div>
             <div>
               <span>CONTACT</span>
+              <a href={CONTACT.applyFormUrl} target="_blank" rel="noopener noreferrer">
+                온라인 신청서 작성하기
+              </a>
               <a href={CONTACT.phoneHref}>전화 {CONTACT.phoneDisplay}</a>
               <a href={CONTACT.instagramUrl} target="_blank" rel="noreferrer">
                 인스타그램 {CONTACT.instagramHandle}
@@ -229,10 +235,11 @@ export default function SiteLayout({ children }: { children: ReactNode }) {
           상호 저스트비 <span>·</span> 대표 이주리 <span>·</span> 사업자등록번호 525-53-01260
         </p>
         <p className="footer-disclaimer">
-          JUST BE(저스트비) 공식 홈페이지입니다. 프로그램 신청·문의는 전화 {CONTACT.phoneDisplay}
-          또는 인스타그램 {CONTACT.instagramHandle} DM으로 받으며, 홈페이지에서는 결제나 개인정보
-          입력을 받지 않습니다. 활동 갤러리의 사진은 실제 JUST BE 활동 기록이고, 그 밖의 일부
-          이미지는 분위기를 전하는 연출·참고 이미지입니다.
+          JUST BE(저스트비) 공식 홈페이지입니다. 프로그램 신청·문의는 온라인 신청서, 전화{" "}
+          {CONTACT.phoneDisplay} 또는 인스타그램 {CONTACT.instagramHandle} DM으로 받으며,
+          홈페이지에서는 결제를 진행하지 않습니다. 온라인 신청서는 Google Forms로 접수되며,
+          입력하신 이름·연락처는 신청 확인 및 안내 연락 목적으로만 사용합니다. 활동 갤러리의 사진은
+          실제 JUST BE 활동 기록이고, 그 밖의 일부 이미지는 분위기를 전하는 연출·참고 이미지입니다.
         </p>
       </footer>
       <div className="site-share-control">

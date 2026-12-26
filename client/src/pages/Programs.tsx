@@ -92,7 +92,16 @@ export default function Programs() {
       <div className="demo-note">
         <Info size={20} />
         <span>
-          모집 중인 프로그램은 전화 {CONTACT.phoneDisplay} 또는 인스타그램{" "}
+          모집 중인 프로그램은{" "}
+          <a
+            href={CONTACT.applyFormUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{ textDecoration: "underline", textUnderlineOffset: 4, fontWeight: 600 }}
+          >
+            온라인 신청서
+          </a>
+          , 전화 {CONTACT.phoneDisplay} 또는 인스타그램{" "}
           {CONTACT.instagramHandle} DM으로 신청·문의할 수 있습니다. 지난 프로그램은
           JB의 활동 기록으로 남겨 두었습니다.
         </span>

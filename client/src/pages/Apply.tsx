@@ -1,5 +1,5 @@
 import { Link } from "wouter";
-import { ArrowLeft, ArrowUpRight, Info, Instagram, Phone } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, ClipboardList, Info, Instagram, Phone } from "lucide-react";
 import {
   CONTACT,
   getProgramBrandName,
@@ -60,9 +60,9 @@ export default function Apply({ id }: { id: string }) {
         </h1>
         <p>
           {program.registrationOpen
-            ? `홈페이지에서는 결제나 개인정보를 받지 않습니다. ${
+            ? `온라인 신청서를 작성하시거나 ${
                 contact.name ? `${contact.name} ${contact.phoneDisplay}` : "전화"
-              } 또는 인스타그램 DM으로 편하게 신청·문의해 주세요.`
+              } 또는 인스타그램 DM으로 편하게 신청·문의해 주세요. 홈페이지에서는 결제가 진행되지 않습니다.`
             : "이 프로그램은 이미 진행이 끝났습니다. 다음 일정이 열리면 프로그램 페이지와 인스타그램으로 안내합니다."}
         </p>
       </div>
@@ -81,7 +81,16 @@ export default function Apply({ id }: { id: string }) {
           {program.registrationOpen ? (
             <>
               <div className="contact-actions">
-                <a className="button" href={contact.phoneHref}>
+                <a
+                  className="button"
+                  href={CONTACT.applyFormUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <ClipboardList size={19} aria-hidden="true" />
+                  온라인 신청서 작성하기
+                </a>
+                <a className="button button-outline" href={contact.phoneHref}>
                   <Phone size={19} aria-hidden="true" />
                   {contact.name
                     ? `${contact.name} ${contact.phoneDisplay}`
@@ -128,8 +137,9 @@ export default function Apply({ id }: { id: string }) {
           <h2>이렇게 신청합니다</h2>
           <ol className="apply-steps">
             <li>
-              <strong>전화 또는 DM</strong>
+              <strong>온라인 신청서 · 전화 · DM</strong>
               <span>
+                위의 온라인 신청서를 작성하시거나{" "}
                 {contact.name
                   ? `${contact.name} ${contact.phoneDisplay}`
                   : contact.phoneDisplay}
@@ -156,8 +166,8 @@ export default function Apply({ id }: { id: string }) {
             </a>
           </div>
           <p>
-            홈페이지에서 카드번호·연락처 등 개인정보를 입력받지 않으며, 결제도 진행하지
-            않습니다.
+            결제는 홈페이지에서 진행하지 않습니다. 온라인 신청서에 입력하신 이름·연락처는
+            신청 확인 및 안내 연락 목적으로만 사용합니다.
           </p>
         </aside>
       </div>

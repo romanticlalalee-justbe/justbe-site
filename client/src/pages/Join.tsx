@@ -1,4 +1,12 @@
-import { ArrowRight, BookOpen, HeartHandshake, Instagram, Phone, Sparkles } from "lucide-react";
+import {
+  ArrowRight,
+  BookOpen,
+  ClipboardList,
+  HeartHandshake,
+  Instagram,
+  Phone,
+  Sparkles,
+} from "lucide-react";
 import { Link } from "wouter";
 import { CONTACT } from "@/lib/data";
 import { usePageMeta } from "@/lib/usePageMeta";
@@ -6,7 +14,7 @@ import { usePageMeta } from "@/lib/usePageMeta";
 export default function Join() {
   usePageMeta(
     "JB 회원 안내",
-    "JB CLUB·JB ACADEMY 회원 안내 — JUST BE와 함께하는 방법을 전화 또는 인스타그램 DM으로 문의해 주세요."
+    "JB CLUB·JB ACADEMY 회원 안내 — JUST BE와 함께하는 방법을 온라인 신청서, 전화 또는 인스타그램 DM으로 문의해 주세요."
   );
   return (
     <div className="form-shell">
@@ -47,7 +55,7 @@ export default function Join() {
           </div>
           <div>
             <dt>방법</dt>
-            <dd>전화 또는 인스타그램 DM으로 이름과 관심 분야를 알려주세요.</dd>
+            <dd>온라인 신청서를 작성하시거나, 전화 또는 인스타그램 DM으로 이름과 관심 분야를 알려주세요.</dd>
           </div>
           <div>
             <dt>전화</dt>
@@ -65,7 +73,16 @@ export default function Join() {
           </div>
         </dl>
         <div className="contact-actions">
-          <a className="button" href={CONTACT.phoneHref}>
+          <a
+            className="button"
+            href={CONTACT.applyFormUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <ClipboardList size={19} aria-hidden="true" />
+            온라인 신청서 작성하기
+          </a>
+          <a className="button button-outline" href={CONTACT.phoneHref}>
             <Phone size={19} aria-hidden="true" />
             전화 문의 {CONTACT.phoneDisplay}
           </a>
@@ -86,8 +103,9 @@ export default function Join() {
         <ArrowRight size={20} />
       </Link>
       <p className="subtle-note" style={{ marginTop: 18 }}>
-        홈페이지에서는 회원 계정을 만들지 않으며, 이름·연락처 등 개인정보를 입력받지
-        않습니다.
+        홈페이지에서는 회원 계정을 만들지 않습니다. 온라인 신청서는 Google Forms로 접수되며,
+        입력하신 이름·연락처는 신청 확인 및 안내 연락 목적으로만 사용하고 목적 달성 후
+        파기합니다.
       </p>
     </div>
   );
