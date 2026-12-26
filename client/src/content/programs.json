@@ -3,7 +3,7 @@
     "title": "2027 겨울방학 특별 프로그램 · JB ACT & SPEAK 연기 특강",
     "category": "겨울방학 연기 특강",
     "brand": "movement",
-    "registrationOpen": true,
+    "registrationOpen": false,
     "date": "2027-01-01",
     "dateLabel": "2027년 1월 ~ 2월 말",
     "duration": "총 8회 · 회당 120분 · 총 16시간",
@@ -20,14 +20,14 @@
     "contactName": "해오름국어논술학원",
     "contactPhone": "031-947-8660",
     "contactNote": "수강 신청 및 문의: 해오름국어논술학원 031-947-8660",
-    "publicationStatus": "published",
+    "publicationStatus": "draft",
     "id": "winter-act-speak-2027"
   },
   {
     "title": "JUST BE × BNI 1기 · 비즈니스 액팅 & 스피치 8주 프로그램",
     "category": "비즈니스 액팅",
     "brand": "coaching",
-    "registrationOpen": true,
+    "registrationOpen": false,
     "date": "2027-01-12",
     "time": "11:00 ~ 14:00",
     "duration": "매주 화요일 · 3시간 · 총 8주 (2/9 설 휴강)",
@@ -46,7 +46,7 @@
       "/images/justbe-bni-curriculum.png"
     ],
     "contactNote": "신청 및 문의: 전화 010-4300-2650 또는 인스타그램 @jb_just_be DM. 선착순 8명 마감.",
-    "publicationStatus": "published",
+    "publicationStatus": "draft",
     "id": "bni-acting-8week"
   },
   {

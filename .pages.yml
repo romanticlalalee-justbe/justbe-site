@@ -195,6 +195,10 @@ content:
       - name: image
         label: 대표 이미지
         type: image
+      - name: imageCaption
+        label: 사진 출처 (선택)
+        type: string
+        description: "예) 사진 ©Wikimedia Commons — 대표 이미지 아래 작게 표시됩니다."
       - name: body
         label: 본문 문단
         type: text

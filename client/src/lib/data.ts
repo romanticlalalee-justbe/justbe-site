@@ -69,6 +69,7 @@ export interface Article {
   category: string;
   excerpt: string;
   image: string;
+  imageCaption?: string;
   body: string[];
   date: string;
   practicalApplication?: string;

@@ -317,6 +317,12 @@
   line-height: 1.8;
   margin-top: 12px;
 }
+.journal-article-figure .journal-image-caption {
+  display: block;
+  color: #8b9082;
+  font-size: 0.61111rem;
+  line-height: 1.6;
+}
 .journal-article-layout {
   display: grid;
   grid-template-columns: 1fr minmax(0, 710px) 1fr;

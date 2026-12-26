@@ -420,8 +420,11 @@ textarea {
       transparent 75%,
       rgba(39, 28, 21, 0.22) 100%);
   z-index: -2;
+  pointer-events: none;
 }
 .hero-copy {
+  position: relative;
+  z-index: 2;
   padding: 92px 6.2% 110px;
   color: white;
 }
@@ -453,6 +456,7 @@ textarea {
   bottom: 25px;
   left: 6.2%;
   right: 4.6%;
+  pointer-events: none;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -475,6 +479,7 @@ textarea {
   position: absolute;
   right: 23px;
   top: 70px;
+  pointer-events: none;
   writing-mode: vertical-rl;
   color: #eaece3;
   letter-spacing: 0.22em;

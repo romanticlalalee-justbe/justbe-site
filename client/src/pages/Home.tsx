@@ -40,9 +40,18 @@ export default function Home() {
               <br />
               당신의 다음 이야기가 여기서 시작됩니다.
             </p>
-            <Link href="#jb-life-intro" className="button button-ivory">
+            <a
+              href="#jb-life-intro"
+              className="button button-ivory"
+              onClick={event => {
+                event.preventDefault();
+                document
+                  .getElementById("jb-life-intro")
+                  ?.scrollIntoView({ behavior: "smooth", block: "start" });
+              }}
+            >
               JUST BE 알아보기 <ArrowUpRight size={21} />
-            </Link>
+            </a>
           </div>
           <div className="hero-bottom">
             <span>JUST BE. JUST ACT. JUST LIVE.</span>

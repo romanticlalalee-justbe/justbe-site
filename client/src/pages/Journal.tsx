@@ -219,6 +219,9 @@ export function ArticlePage({ id }: { id: string }) {
           />
           <figcaption>
             {article.corner || article.series || "JUST BE JOURNAL"}
+            {article.imageCaption && (
+              <span className="journal-image-caption">{article.imageCaption}</span>
+            )}
           </figcaption>
         </figure>
         <div className="journal-article-layout">
