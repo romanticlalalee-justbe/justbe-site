@@ -139,7 +139,7 @@ export default function Apply({ id }: { id: string }) {
             <li>
               <strong>온라인 신청서 · 전화 · DM</strong>
               <span>
-                위의 온라인 신청서를 작성하시거나{" "}
+                온라인 신청서를 작성하시거나{" "}
                 {contact.name
                   ? `${contact.name} ${contact.phoneDisplay}`
                   : contact.phoneDisplay}
